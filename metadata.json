@@ -1,0 +1,6 @@
+{
+  "name": "แม่พร้อม (Mae Prom)",
+  "description": "ผู้ช่วยส่วนตัวในการส่งเสริมการดูแลตนเองอย่างมีประสิทธิภาพและปลอดภัยหลังคลอด อิงตามมาตรฐานสาธารณสุขและดูแลสุขภาพ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
